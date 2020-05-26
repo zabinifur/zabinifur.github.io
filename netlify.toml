@@ -1,0 +1,27 @@
+[[headers]]
+  for = "*.css"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000"
+[[headers]]
+  for = "*.png"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000"
+[[headers]]
+  for = "*.jpg"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000"
+[[redirects]]
+  from = "http://zfurdesign.it/*"
+  to = "https://www.zfurdesign.it/:splat"
+  status = 301
+  force = true
+[[redirects]]
+  from = "http://www.zfurdesign.it/*"
+  to = "https://www.zfurdesign.it/:splat"
+  status = 301
+  force = true
+[[redirects]]
+  from = "https://www-zfurdesign-it.netlify.app/*"
+  to = "https://www.zfurdesign.it/:splat"
+  status = 301
+  force = true
