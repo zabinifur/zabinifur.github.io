@@ -453,6 +453,41 @@ text-decoration:none;
     margin:5px 0;
 }
 
+/* footer items: never split inside an item; between items a small
+   diamond drawn in CSS (no font glyph), with a space on each side */
+#footer .item{
+    white-space: nowrap;
+}
+#footer .sep{
+    display: inline-block;
+    width: 5px;
+    height: 5px;
+    margin: 0 0.6em;
+    background: #fff;
+    opacity: 0.6;
+    transform: rotate(45deg);
+    vertical-align: middle;
+}
+/* medium screens: the items need two lines, so the separator between
+   contacts and tax data becomes the line break */
+@media screen and (min-width: 800px) and (max-width: 1023px) {
+    #footer .sep-break{
+        display: block;
+        height: 0;
+        margin: 0;
+        opacity: 0;
+    }
+}
+/* narrow screens: one item per line, no separators */
+@media screen and (max-width: 799px) {
+    #footer .item{
+        display: block;
+    }
+    #footer .sep{
+        display: none;
+    }
+}
+
 #footer a:link,#footer a:visited,#footer a:active,#footer a:hover{
     color: #fff;
     font-weight: bold;
