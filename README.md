@@ -11,6 +11,9 @@ Sito statico di [www.zabinifur.it](https://www.zabinifur.it).
 | `css/questrial.css`, `fonts/questrial/` | Font Questrial servito dal sito (SIL OFL 1.1) |
 | `vendor/fontawesome-free/` | Font Awesome Free 7.3.1 (icone dei pulsanti, licenza in `LICENSE.txt`) |
 | `img/logo.png`, `img/sfondo.jpg` | Immagini del sito |
+| `favicon.ico`, `img/icon.svg`, `img/apple-touch-icon.png` | Icone del sito (Z bianca su nero) |
+| `img/icon-512.png`, `img/icon-framed.svg` | Icona con cornice per l'avatar dell'organizzazione GitHub (non pubblicate) |
+| `tools/make-icons.py` | Rigenera tutte le icone dalla Z di Questrial (`fonttools`, `brotli`, `pillow`) |
 | `img/facebook/` | Copertine per la pagina Facebook (non pubblicate) |
 
 ## Pubblicazione
