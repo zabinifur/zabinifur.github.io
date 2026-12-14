@@ -1,26 +1,33 @@
-# [Start Bootstrap](http://startbootstrap.com/) - [Grayscale](http://startbootstrap.com/template-overviews/grayscale/)
+# Pellicceria Zabini Ferrara by Z Fur Design
 
-[Grayscale](http://startbootstrap.com/template-overviews/grayscale/) is a multipurpose, one page HTML theme for [Bootstrap](http://getbootstrap.com/) created by [Start Bootstrap](http://startbootstrap.com/). This template features various content sections and a Google Maps section with a custom map marker.
+Sito statico di [www.zabinifur.it](https://www.zabinifur.it).
 
-## Getting Started
+## Struttura
 
-To use this template, choose one of the following options to get started:
-* Download the latest release on Start Bootstrap
-* Fork this repository on GitHub
+| Percorso | Contenuto |
+|---|---|
+| `index.html` | Unica pagina del sito |
+| `css/reset_html5.css`, `css/screen.css` | Stili del sito |
+| `css/questrial.css`, `fonts/questrial/` | Font Questrial servito dal sito (SIL OFL 1.1) |
+| `vendor/fontawesome-free/` | Font Awesome Free 5.15.4 (icone dei pulsanti) |
+| `img/logo.png`, `img/sfondo.jpg` | Immagini del sito |
+| `img/facebook/` | Copertine per la pagina Facebook (non pubblicate) |
 
-## Bugs and Issues
+## Pubblicazione
 
-Have a bug or an issue with this template? [Open a new issue](https://github.com/IronSummitMedia/startbootstrap-grayscale/issues) here on GitHub or leave a comment on the [template overview page at Start Bootstrap](http://startbootstrap.com/template-overviews/grayscale/).
+Il workflow [`.github/workflows/pages.yml`](.github/workflows/pages.yml) pubblica il sito
+su GitHub Pages a ogni push sul ramo indicato in `on.push.branches`, oppure a mano da
+*Actions → Publish to GitHub Pages → Run workflow*.
 
-## Creator
+Vengono pubblicati solo i file e le cartelle elencati in [`site-files.txt`](site-files.txt):
+un file nuovo che il sito deve servire va aggiunto lì.
 
-Start Bootstrap was created by and is maintained by **David Miller**, Managing Parter at [Iron Summit Media Strategies](http://www.ironsummitmedia.com/).
+Non serve alcuna build: per provare il sito in locale basta aprire `index.html` o
+servire la cartella con un qualsiasi server statico.
 
-* https://twitter.com/davidmillerskt
-* https://github.com/davidtmiller
+## Storia
 
-Start Bootstrap is based on the [Bootstrap](http://getbootstrap.com/) framework created by [Mark Otto](https://twitter.com/mdo) and [Jacob Thorton](https://twitter.com/fat).
-
-## Copyright and License
-
-Copyright 2013-2015 Iron Summit Media Strategies, LLC. Code released under the [Apache 2.0](https://github.com/IronSummitMedia/startbootstrap-grayscale/blob/gh-pages/LICENSE) license.
+Le release sono taggate (`v1.0.0` …) e descritte nelle
+[Releases](https://github.com/zabinifur/zabinifur.github.io/releases).
+I tag `zfurdesign-2020-05` e `backup-2019-08-13` conservano, come archivio, la versione
+per il dominio dismesso zfurdesign.it e il caricamento iniziale dal repository di backup.
