@@ -48,25 +48,6 @@ python tools/build-site.py
 
 Il risultato finisce in `_site/`, che è ignorata da git.
 
-## Dominio
-
-Il sito è pubblicato su GitHub Pages all'indirizzo principale `www.zabinifur.it`.
-`zabinifur.it` e `zabinifur.github.io` rimandano lì.
-
-Il dominio si imposta in *Settings → Pages → Custom domain* del repository, non con un file
-`CNAME`: quando si pubblica con GitHub Actions quel file viene ignorato.
-
-Record DNS su Aruba:
-
-| Nome | Tipo | Valore |
-| --- | --- | --- |
-| `www` | CNAME | `zabinifur.github.io.` |
-| `@` (zabinifur.it) | A | `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153` |
-| `@` (zabinifur.it) | AAAA | `2606:50c0:8000::153`, `2606:50c0:8001::153`, `2606:50c0:8002::153`, `2606:50c0:8003::153` |
-| `_github-pages-challenge-zabinifur` | TXT | codice di verifica del dominio fornito da GitHub |
-
-I record della posta (`MX`, `mx`, il TXT `v=spf1 …`) non riguardano il sito e restano invariati.
-
 ## Storia
 
 Le release sono taggate (`v1.0.0` …) e descritte nelle
