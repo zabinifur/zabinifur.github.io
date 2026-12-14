@@ -427,11 +427,18 @@ text-decoration:none;
 
 
 
-/* six buttons: three per row on wide screens, so they keep two rows */
-@media screen and (min-width: 800px) {
+/* six buttons in two groups of three, split by a <br />: the break only
+   applies on wide screens, where the buttons sit three per row */
+#main p.btn br{
+    display: none;
+}
+@media screen and (min-width: 760px) {
     #main p.btn{
         width: 750px;
         margin: 20px 0 20px -125px;
+    }
+    #main p.btn br{
+        display: inline;
     }
 }
 
