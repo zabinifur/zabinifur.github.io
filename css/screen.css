@@ -200,7 +200,13 @@ sup{
     color: #fff;
     text-transform: uppercase;
     font-weight: normal;
-    display:  inline-block;
+    /* icon and label side by side, vertically centred in the button */
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75em;
+    vertical-align: middle;
+    white-space: nowrap;
     padding: 10px 30px;
     -moz-border-radius: 2px;
     -webkit-border-radius: 2px;
