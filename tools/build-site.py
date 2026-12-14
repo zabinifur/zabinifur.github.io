@@ -155,7 +155,7 @@ def build_font_awesome(out, used):
     css = banner + note + rcssmin.cssmin(css)
     target = out / FA / "css/all.min.css"
     target.parent.mkdir(parents=True, exist_ok=True)
-    target.write_text(css, encoding="utf-8")
+    target.write_text(css, encoding="utf-8", newline="\n")
     for name in fonts:
         family = next(f for f in FA_RENAME
                       if ("Brands" in f) == ("brands" in name))
@@ -171,7 +171,7 @@ def build_questrial(out, chars):
     subset_font(ROOT / QUESTRIAL, out / QUESTRIAL_OUT, {ord(c) for c in chars})
     css = ("@font-face{font-family:'Questrial';font-style:normal;font-weight:400;"
            f"src:url(../{QUESTRIAL_OUT}) format('woff2')}}")
-    (out / "css/questrial.css").write_text(css, encoding="utf-8")
+    (out / "css/questrial.css").write_text(css, encoding="utf-8", newline="\n")
 
 
 def optimize_image(path):
