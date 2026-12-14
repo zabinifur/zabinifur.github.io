@@ -9,7 +9,7 @@ Sito statico di [www.zabinifur.it](https://www.zabinifur.it).
 | `index.html` | Unica pagina del sito |
 | `css/reset_html5.css`, `css/screen.css` | Stili del sito |
 | `css/questrial.css`, `fonts/questrial/` | Font Questrial servito dal sito (SIL OFL 1.1) |
-| `vendor/fontawesome-free/` | Font Awesome Free 5.15.4 (icone dei pulsanti) |
+| `vendor/fontawesome-free/` | Font Awesome Free 7.3.1 (icone dei pulsanti, licenza in `LICENSE.txt`) |
 | `img/logo.png`, `img/sfondo.jpg` | Immagini del sito |
 | `img/facebook/` | Copertine per la pagina Facebook (non pubblicate) |
 
