@@ -1,0 +1,7 @@
+index.html
+css/reset_html5.css
+css/screen.css
+img/logo.png
+img/sfondo.jpg
+vendor/fontawesome-free/css
+vendor/fontawesome-free/webfonts
