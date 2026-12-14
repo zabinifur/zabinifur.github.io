@@ -1,15 +1,12 @@
 # Publishes the static site to GitHub Pages (https://zabinifur.github.io).
 # Only the files the site actually serves are published: sources, build
 # tooling and template leftovers stay in the repository.
-#
-# The trigger branch is temporary: switch it to master when the site is
-# ready to be published from there.
 name: Publish to GitHub Pages
 
 on:
   push:
     branches:
-      - update-components
+      - master
   workflow_dispatch:
 
 permissions:
