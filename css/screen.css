@@ -207,7 +207,10 @@ sup{
     gap: 0.75em;
     vertical-align: middle;
     white-space: nowrap;
-    padding: 10px 30px;
+    /* same outer size as before (140px + 2x30px): wider content area, so
+       icon, gap and label always fit and the block stays centred */
+    width: 170px;
+    padding: 10px 15px;
     -moz-border-radius: 2px;
     -webkit-border-radius: 2px;
     border-radius: 2px;
@@ -217,6 +220,15 @@ sup{
     margin: 10px 20px;
 }
 
+
+#contenitore .btn a i,
+#contenitore .btn a span{
+    flex-shrink: 0;
+}
+
+#contenitore .btn a span{
+    font-size: 1.1em;
+}
 
 #contenitore .btn a:hover,#contenitore .btn a:focus{
     background: rgba(255,255,255,0.5);
