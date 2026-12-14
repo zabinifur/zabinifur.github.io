@@ -3,10 +3,10 @@ css/reset_html5.css
 css/screen.css
 img/logo.png
 img/sfondo.jpg
-vendor/fontawesome-free/css
-vendor/fontawesome-free/webfonts
+vendor/fontawesome-free/css/all.min.css
+vendor/fontawesome-free/LICENSE.txt
 css/questrial.css
-fonts/questrial
+fonts/questrial/OFL.txt
 js/site.js
 favicon.ico
 img/icon.svg

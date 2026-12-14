@@ -1,0 +1,9 @@
+# Tools for tools/build-site.py and tools/make-icons.py
+brotli==1.2.1
+fonttools==4.69.1
+minify-html==0.18.1
+mozjpeg-lossless-optimization==1.3.3
+pillow==13.0.0
+rcssmin==1.3.0
+rjsmin==1.3.0
+zopflipy==1.14
