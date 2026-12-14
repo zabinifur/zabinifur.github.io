@@ -1,2 +1,2 @@
-node_modules
-bower_componentsdist/
+# Local build output of the GitHub Pages workflow
+_site/
