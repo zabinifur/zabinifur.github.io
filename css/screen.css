@@ -453,8 +453,10 @@ text-decoration:none;
     margin:5px 0;
 }
 
-#footer a:link,#footer a:visited,#footer a:active{
+#footer a:link,#footer a:visited,#footer a:active,#footer a:hover{
     color: #fff;
+    font-weight: bold;
+    text-decoration: none;
 }
 
 @media screen and (min-height: 550px) {
