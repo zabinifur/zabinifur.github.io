@@ -235,7 +235,26 @@ sup{
     color: #000;
     font-weight: bold;
     text-shadow: none;
-    transition: all 500ms ease-out; 
+    transition: all 500ms ease-out;
+}
+
+/* popup shown by js/site.js for placeholder links (data-coming-soon) */
+.popup{
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 1000;
+    max-width: 80%;
+    padding: 20px 30px;
+    background: rgba(0,0,0,0.85);
+    color: #fff;
+    border: 2px solid #fff;
+    border-radius: 2px;
+    font-family: 'Questrial', "Arial", sans-serif;
+    font-size: 1.1em;
+    text-align: center;
+    cursor: pointer;
 }
 
 
@@ -408,6 +427,14 @@ text-decoration:none;
 
 
 
+/* six buttons: three per row on wide screens, so they keep two rows */
+@media screen and (min-width: 800px) {
+    #main p.btn{
+        width: 750px;
+        margin: 20px 0 20px -125px;
+    }
+}
+
 /* --------------------------- 2.4 FOOTER */
 
 #footer{
@@ -442,4 +469,30 @@ text-decoration:none;
         font-size:1em;
     }
 
+}
+/* --------------------------- 2.5 SMALL SCREENS */
+/* Below 800px wide or 700px high the buttons need more room than the
+   fixed-height, absolutely positioned #main offers: lay the page out in
+   flow, with the content centred and the footer at the bottom, scrolling
+   when needed. */
+@media screen and (max-width: 799px), screen and (max-height: 699px) {
+    #contenitore{
+        display: flex;
+        flex-direction: column;
+        height: auto;
+        min-height: 100vh;
+    }
+    #main{
+        position: relative;
+        top: auto;
+        left: auto;
+        height: auto;
+        margin: auto;
+        padding: 30px 0;
+    }
+    #footer{
+        position: relative;
+        bottom: auto;
+        flex-shrink: 0;
+    }
 }

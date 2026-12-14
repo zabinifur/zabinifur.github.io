@@ -7,3 +7,4 @@ vendor/fontawesome-free/css
 vendor/fontawesome-free/webfonts
 css/questrial.css
 fonts/questrial
+js/site.js
