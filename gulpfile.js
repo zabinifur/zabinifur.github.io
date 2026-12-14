@@ -72,6 +72,19 @@ gulp.task('copy', function() {
 // Run everything
 gulp.task('default', ['less', 'minify-css', 'minify-js', 'copy']);
 
+// Build the static site into /dist (publish directory used by Netlify)
+gulp.task('build', ['default'], function() {
+    return gulp.src([
+            'index.html',
+            '.htaccess',
+            'css/**/*',
+            'js/**/*',
+            'img/**/*',
+            'vendor/**/*'
+        ], { base: '.' })
+        .pipe(gulp.dest('dist'))
+});
+
 // Configure the browserSync task
 gulp.task('browserSync', function() {
     browserSync.init({
